@@ -5,6 +5,7 @@
    "partita": "Frosinone - Juventus",
    "risultato": "0-1",
    "competizione": "Serie A",
+   "dettaglio": "Giornata 1",
    "start": "2026-08-23T16:30:00+00:00",
    "con_orario": true,
    "luogo": "Stadio Benito Stirpe, Frosinone"
@@ -14,6 +15,7 @@
    "partita": "Juventus - Parma",
    "risultato": "2-0",
    "competizione": "Serie A",
+   "dettaglio": "Giornata 2",
    "start": "2026-08-29T18:45:00+00:00",
    "con_orario": true,
    "luogo": "Allianz Stadium, Torino"
@@ -23,6 +25,7 @@
    "partita": "Juventus - Milan",
    "risultato": "1-1",
    "competizione": "Serie A",
+   "dettaglio": "Giornata 3",
    "start": "2026-09-06T18:45:00+00:00",
    "con_orario": true,
    "luogo": "Allianz Stadium, Torino"
@@ -32,6 +35,7 @@
    "partita": "Sassuolo - Juventus",
    "risultato": "3-2",
    "competizione": "Serie A",
+   "dettaglio": "Giornata 4",
    "start": "2026-09-13T18:45:00+00:00",
    "con_orario": true,
    "luogo": "MAPEI Stadium - Città del Tricolore, Reggio Emilia"
@@ -41,6 +45,7 @@
    "partita": "Juventus - NEC Nijmegen",
    "risultato": "5-0",
    "competizione": "Europa League",
+   "dettaglio": "Fase campionato, giornata 1",
    "start": "2026-09-17T19:00:00+00:00",
    "con_orario": true,
    "luogo": "Allianz Stadium, Torino"
@@ -50,6 +55,7 @@
    "partita": "Juventus - Atalanta",
    "risultato": "2-0",
    "competizione": "Serie A",
+   "dettaglio": "Giornata 5",
    "start": "2026-09-20T16:00:00+00:00",
    "con_orario": true,
    "luogo": "Allianz Stadium, Torino"
@@ -59,6 +65,7 @@
    "partita": "Cagliari - Juventus",
    "risultato": "1-1",
    "competizione": "Serie A",
+   "dettaglio": "Giornata 6",
    "start": "2026-10-11T18:45:00+00:00",
    "con_orario": true,
    "luogo": "Unipol Domus, Cagliari"
@@ -68,6 +75,7 @@
    "partita": "Celta Vigo - Juventus",
    "risultato": "1-2",
    "competizione": "Europa League",
+   "dettaglio": "Fase campionato, giornata 2",
    "start": "2026-10-15T19:00:00+00:00",
    "con_orario": true,
    "luogo": "Estadio Abanca-Balaídos, Vigo"
@@ -77,6 +85,7 @@
    "partita": "Juventus - Lazio",
    "risultato": "0-3",
    "competizione": "Serie A",
+   "dettaglio": "Giornata 7",
    "start": "2026-10-18T18:45:00+00:00",
    "con_orario": true,
    "luogo": "Allianz Stadium, Torino"
@@ -86,6 +95,7 @@
    "partita": "Juventus - Rennes",
    "risultato": "2-2",
    "competizione": "Europa League",
+   "dettaglio": "Fase campionato, giornata 3",
    "start": "2026-10-22T16:45:00+00:00",
    "con_orario": true,
    "luogo": "Allianz Stadium, Torino"
@@ -95,6 +105,7 @@
    "partita": "Lecce - Juventus",
    "risultato": "0-2",
    "competizione": "Serie A",
+   "dettaglio": "Giornata 8",
    "start": "2026-10-25T17:00:00+00:00",
    "con_orario": true,
    "luogo": "Stadio Comunale Via del Mare, Lecce"
@@ -104,6 +115,7 @@
    "partita": "Genoa - Juventus",
    "risultato": "2-0",
    "competizione": "Serie A",
+   "dettaglio": "Giornata 9",
    "start": "2026-10-28T19:45:00+00:00",
    "con_orario": true,
    "luogo": "Stadio Comunale Luigi Ferraris, Genova"
@@ -113,6 +125,7 @@
    "partita": "Juventus - Napoli",
    "risultato": "2-0",
    "competizione": "Serie A",
+   "dettaglio": "Giornata 10",
    "start": "2026-11-01T19:45:00+00:00",
    "con_orario": true,
    "luogo": "Allianz Stadium, Torino"
@@ -122,6 +135,7 @@
    "partita": "AZ Alkmaar - Juventus",
    "risultato": "1-2",
    "competizione": "Europa League",
+   "dettaglio": "Fase campionato, giornata 4",
    "start": "2026-11-05T20:00:00+00:00",
    "con_orario": true,
    "luogo": "AFAS Stadion, Alkmaar"
@@ -131,6 +145,7 @@
    "partita": "Fiorentina - Juventus",
    "risultato": "2-2",
    "competizione": "Serie A",
+   "dettaglio": "Giornata 11",
    "start": "2026-11-08T19:45:00+00:00",
    "con_orario": true,
    "luogo": "Stadio Artemio Franchi, Firenze"
@@ -140,6 +155,7 @@
    "partita": "Juventus - Venezia",
    "risultato": "4-0",
    "competizione": "Serie A",
+   "dettaglio": "Giornata 12",
    "start": "2026-11-22T11:30:00+00:00",
    "con_orario": true,
    "luogo": "Allianz Stadium, Torino"
@@ -149,6 +165,7 @@
    "partita": "Juventus - Omonia Nicosia",
    "risultato": "4-1",
    "competizione": "Europa League",
+   "dettaglio": "Fase campionato, giornata 5",
    "start": "2026-11-26T20:00:00+00:00",
    "con_orario": true,
    "luogo": "Allianz Stadium, Torino"
@@ -158,6 +175,7 @@
    "partita": "Como - Juventus",
    "risultato": "3-0",
    "competizione": "Serie A",
+   "dettaglio": "Giornata 13",
    "start": "2026-11-29T19:45:00+00:00",
    "con_orario": true,
    "luogo": "Stadio Giuseppe Sinigaglia, Como"
@@ -167,6 +185,7 @@
    "partita": "Juventus - Sassuolo",
    "risultato": "2-1",
    "competizione": "Coppa Italia",
+   "dettaglio": "Ottavi",
    "start": "2026-12-03T20:00:00+00:00",
    "con_orario": true,
    "luogo": "Allianz Stadium, Torino"
@@ -176,6 +195,7 @@
    "partita": "Juventus - Udinese",
    "risultato": "4-0",
    "competizione": "Serie A",
+   "dettaglio": "Giornata 14",
    "start": "2026-12-06T17:00:00+00:00",
    "con_orario": true,
    "luogo": "Allianz Stadium, Torino"
@@ -185,6 +205,7 @@
    "partita": "Hapoel Beer Sheva - Juventus",
    "risultato": "1-5",
    "competizione": "Europa League",
+   "dettaglio": "Fase campionato, giornata 6",
    "start": "2026-12-10T17:45:00+00:00",
    "con_orario": true,
    "luogo": "Giulești, Bucharest"
@@ -194,6 +215,7 @@
    "partita": "Juventus - Monza",
    "risultato": "1-2",
    "competizione": "Serie A",
+   "dettaglio": "Giornata 15",
    "start": "2026-12-14T19:45:00+00:00",
    "con_orario": true,
    "luogo": "Allianz Stadium, Torino"
@@ -203,6 +225,7 @@
    "partita": "Roma - Juventus",
    "risultato": "0-3",
    "competizione": "Serie A",
+   "dettaglio": "Giornata 16",
    "start": "2026-12-19T19:45:00+00:00",
    "con_orario": true,
    "luogo": "Stadio Olimpico, Roma"
@@ -211,7 +234,8 @@
    "id": "match-1550248@matchcalendar.football",
    "partita": "Bologna - Juventus",
    "risultato": "",
-   "competizione": "",
+   "competizione": "Serie A",
+   "dettaglio": "Giornata 17",
    "start": "2027-01-03T19:45:00+00:00",
    "con_orario": true,
    "luogo": "Stadio Renato Dall'Ara, Bologna"
@@ -220,7 +244,8 @@
    "id": "match-1550261@matchcalendar.football",
    "partita": "Juventus - Torino",
    "risultato": "",
-   "competizione": "",
+   "competizione": "Serie A",
+   "dettaglio": "Giornata 18",
    "start": "2027-01-06T11:30:00+00:00",
    "con_orario": true,
    "luogo": "Allianz Stadium, Torino"
@@ -229,7 +254,8 @@
    "id": "match-1550272@matchcalendar.football",
    "partita": "Inter - Juventus",
    "risultato": "",
-   "competizione": "",
+   "competizione": "Serie A",
+   "dettaglio": "Giornata 19",
    "start": "2027-01-10T19:45:00+00:00",
    "con_orario": true,
    "luogo": "Stadio Giuseppe Meazza, Milano"
@@ -238,7 +264,8 @@
    "id": "match-1550280@matchcalendar.football",
    "partita": "Juventus - Genoa",
    "risultato": "",
-   "competizione": "",
+   "competizione": "Serie A",
+   "dettaglio": "Giornata 20",
    "start": "2027-01-17T19:45:00+00:00",
    "con_orario": true,
    "luogo": "Allianz Stadium, Torino"
@@ -247,7 +274,8 @@
    "id": "match-1636259@matchcalendar.football",
    "partita": "Ferencvárosi TC - Juventus",
    "risultato": "",
-   "competizione": "",
+   "competizione": "Europa League",
+   "dettaglio": "Fase campionato, giornata 7",
    "start": "2027-01-21T17:45:00+00:00",
    "con_orario": true,
    "luogo": "Groupama Aréna, Budapest"
@@ -256,7 +284,8 @@
    "id": "match-1550294@matchcalendar.football",
    "partita": "Juventus - Cagliari",
    "risultato": "",
-   "competizione": "",
+   "competizione": "Serie A",
+   "dettaglio": "Giornata 21",
    "start": "2027-01-24T19:45:00+00:00",
    "con_orario": true,
    "luogo": "Allianz Stadium, Torino"
@@ -265,7 +294,8 @@
    "id": "match-1636275@matchcalendar.football",
    "partita": "Juventus - Real Sociedad",
    "risultato": "",
-   "competizione": "",
+   "competizione": "Europa League",
+   "dettaglio": "Fase campionato, giornata 8",
    "start": "2027-01-28T20:00:00+00:00",
    "con_orario": true,
    "luogo": "Allianz Stadium, Torino"
@@ -274,7 +304,8 @@
    "id": "match-1550297@matchcalendar.football",
    "partita": "Milan - Juventus",
    "risultato": "",
-   "competizione": "",
+   "competizione": "Serie A",
+   "dettaglio": "Giornata 22",
    "start": "2027-01-31T17:30:00+00:00",
    "con_orario": true,
    "luogo": "Stadio Giuseppe Meazza, Milano"
@@ -283,7 +314,8 @@
    "id": "match-1550313@matchcalendar.football",
    "partita": "Juventus - Sassuolo",
    "risultato": "",
-   "competizione": "",
+   "competizione": "Serie A",
+   "dettaglio": "Giornata 23",
    "start": "2027-02-07T17:30:00+00:00",
    "con_orario": true,
    "luogo": "Allianz Stadium, Torino"
@@ -292,7 +324,8 @@
    "id": "match-1550324@matchcalendar.football",
    "partita": "Napoli - Juventus",
    "risultato": "",
-   "competizione": "",
+   "competizione": "Serie A",
+   "dettaglio": "Giornata 24",
    "start": "2027-02-14T17:30:00+00:00",
    "con_orario": true,
    "luogo": "Stadio Diego Armando Maradona, Napoli"
@@ -301,7 +334,8 @@
    "id": "match-1550331@matchcalendar.football",
    "partita": "Juventus - Bologna",
    "risultato": "",
-   "competizione": "",
+   "competizione": "Serie A",
+   "dettaglio": "Giornata 25",
    "start": "2027-02-21T17:30:00+00:00",
    "con_orario": true,
    "luogo": "Allianz Stadium, Torino"
@@ -310,7 +344,8 @@
    "id": "match-1550344@matchcalendar.football",
    "partita": "Monza - Juventus",
    "risultato": "",
-   "competizione": "",
+   "competizione": "Serie A",
+   "dettaglio": "Giornata 26",
    "start": "2027-02-28T17:30:00+00:00",
    "con_orario": true,
    "luogo": "U-Power Stadium, Monza"
@@ -319,7 +354,8 @@
    "id": "match-1550350@matchcalendar.football",
    "partita": "Juventus - Roma",
    "risultato": "",
-   "competizione": "",
+   "competizione": "Serie A",
+   "dettaglio": "Giornata 27",
    "start": "2027-03-07T17:30:00+00:00",
    "con_orario": true,
    "luogo": "Allianz Stadium, Torino"
@@ -328,7 +364,8 @@
    "id": "match-1550363@matchcalendar.football",
    "partita": "Lazio - Juventus",
    "risultato": "",
-   "competizione": "",
+   "competizione": "Serie A",
+   "dettaglio": "Giornata 28",
    "start": "2027-03-14T17:30:00+00:00",
    "con_orario": true,
    "luogo": "Stadio Olimpico, Roma"
@@ -337,7 +374,8 @@
    "id": "match-1550371@matchcalendar.football",
    "partita": "Juventus - Como",
    "risultato": "",
-   "competizione": "",
+   "competizione": "Serie A",
+   "dettaglio": "Giornata 29",
    "start": "2027-03-21T17:30:00+00:00",
    "con_orario": true,
    "luogo": "Allianz Stadium, Torino"
@@ -346,7 +384,8 @@
    "id": "match-1550385@matchcalendar.football",
    "partita": "Torino - Juventus",
    "risultato": "",
-   "competizione": "",
+   "competizione": "Serie A",
+   "dettaglio": "Giornata 30",
    "start": "2027-04-04T16:30:00+00:00",
    "con_orario": true,
    "luogo": "Stadio Olimpico Grande Torino, Torino"
@@ -355,7 +394,8 @@
    "id": "match-1550392@matchcalendar.football",
    "partita": "Juventus - Lecce",
    "risultato": "",
-   "competizione": "",
+   "competizione": "Serie A",
+   "dettaglio": "Giornata 31",
    "start": "2027-04-11T16:30:00+00:00",
    "con_orario": true,
    "luogo": "Allianz Stadium, Torino"
@@ -364,7 +404,8 @@
    "id": "match-1550406@matchcalendar.football",
    "partita": "Venezia - Juventus",
    "risultato": "",
-   "competizione": "",
+   "competizione": "Serie A",
+   "dettaglio": "Giornata 32",
    "start": "2027-04-18T16:30:00+00:00",
    "con_orario": true,
    "luogo": "Stadio Pierluigi Penzo, Venezia"
@@ -373,7 +414,8 @@
    "id": "match-1550411@matchcalendar.football",
    "partita": "Juventus - Fiorentina",
    "risultato": "",
-   "competizione": "",
+   "competizione": "Serie A",
+   "dettaglio": "Giornata 33",
    "start": "2027-04-25T16:30:00+00:00",
    "con_orario": true,
    "luogo": "Allianz Stadium, Torino"
@@ -382,7 +424,8 @@
    "id": "match-1550419@matchcalendar.football",
    "partita": "Atalanta - Juventus",
    "risultato": "",
-   "competizione": "",
+   "competizione": "Serie A",
+   "dettaglio": "Giornata 34",
    "start": "2027-05-02T16:30:00+00:00",
    "con_orario": true,
    "luogo": "Gewiss Stadium, Bergamo"
@@ -391,7 +434,8 @@
    "id": "match-1550435@matchcalendar.football",
    "partita": "Udinese - Juventus",
    "risultato": "",
-   "competizione": "",
+   "competizione": "Serie A",
+   "dettaglio": "Giornata 35",
    "start": "2027-05-09T16:30:00+00:00",
    "con_orario": true,
    "luogo": "Bluenergy Stadium, Udine"
@@ -400,7 +444,8 @@
    "id": "match-1550441@matchcalendar.football",
    "partita": "Juventus - Inter",
    "risultato": "",
-   "competizione": "",
+   "competizione": "Serie A",
+   "dettaglio": "Giornata 36",
    "start": "2027-05-16T16:30:00+00:00",
    "con_orario": true,
    "luogo": "Allianz Stadium, Torino"
@@ -409,7 +454,8 @@
    "id": "match-1550453@matchcalendar.football",
    "partita": "Parma - Juventus",
    "risultato": "",
-   "competizione": "",
+   "competizione": "Serie A",
+   "dettaglio": "Giornata 37",
    "start": "2027-05-23T16:30:00+00:00",
    "con_orario": true,
    "luogo": "Stadio Ennio Tardini, Parma"
@@ -418,7 +464,8 @@
    "id": "match-1550461@matchcalendar.football",
    "partita": "Juventus - Frosinone",
    "risultato": "",
-   "competizione": "",
+   "competizione": "Serie A",
+   "dettaglio": "Giornata 38",
    "start": "2027-05-30T16:30:00+00:00",
    "con_orario": true,
    "luogo": "Allianz Stadium, Torino"
