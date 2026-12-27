@@ -1,0 +1,53 @@
+name: Calendario Juve
+
+on:
+  schedule:
+    - cron: "17 * * * *"   # ogni ora, al minuto 17
+  workflow_dispatch:        # pulsante "Run workflow" per lanciarlo a mano
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: calendario-juve
+  cancel-in-progress: false
+
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Scarica partite e genera il calendario
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          AVVISO_MINUTI: ${{ vars.AVVISO_MINUTI }}
+          SOURCE_URL: ${{ vars.SOURCE_URL }}
+        run: python juve_calendario.py
+
+      - name: Salva lo stato (solo se è cambiato qualcosa)
+        run: |
+          git config user.name "calendario-juve"
+          git config user.email "calendario-juve@users.noreply.github.com"
+          git add data/stato.json
+          git diff --cached --quiet || git commit -m "Aggiorno partite"
+          git push
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+      - id: deploy
+        uses: actions/deploy-pages@v4
