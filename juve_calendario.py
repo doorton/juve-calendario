@@ -39,10 +39,10 @@ GIORNI = ["lunedì", "martedì", "mercoledì", "giovedì", "venerdì", "sabato",
 MESI = ["gen", "feb", "mar", "apr", "mag", "giu", "lug", "ago", "set", "ott", "nov", "dic"]
 
 ICONE = {
-    "serie a": "🇮🇹",
-    "europa league": "🟠",
-    "champions": "⭐",
-    "conference": "🟢",
+    "serie a": "🅰️",
+    "europa league": "🇪🇺",
+    "champions": "🇪🇺",
+    "conference": "🇪🇺",
     "coppa italia": "🏆",
     "supercoppa": "🏆",
     "friendly": "🤝",
@@ -88,7 +88,7 @@ def leggi_data(valore, parametri):
 
 
 def leggi_eventi(testo):
-    eventi, cur = [], None
+    eventi, cur, in_allarme = [], None, False
     for riga in unfold(testo):
         if riga == "BEGIN:VEVENT":
             cur = {}
@@ -96,7 +96,11 @@ def leggi_eventi(testo):
             if cur is not None and "start" in cur:
                 eventi.append(cur)
             cur = None
-        elif cur is not None and ":" in riga:
+        elif riga == "BEGIN:VALARM":
+            in_allarme = True   # gli avvisi del feed hanno una DESCRIPTION loro: la ignoro
+        elif riga == "END:VALARM":
+            in_allarme = False
+        elif cur is not None and not in_allarme and ":" in riga:
             testa, valore = riga.split(":", 1)
             nome, _, parametri = testa.partition(";")
             nome = nome.upper()
@@ -145,6 +149,23 @@ def partita(summary):
 def risultato(summary):
     m = re.search(r"\b(\d+)\s*[-:–]\s*(\d+)\b", summary)
     return f"{m.group(1)}-{m.group(2)}" if m else ""
+
+
+def dettaglio(ev):
+    """Prima riga della descrizione del feed, tradotta: 'Serie A - Round 17' -> 'Giornata 17'."""
+    riga = ev.get("description", "").split("\n")[0]
+    m = re.search(r"Round (\d+)$", riga)
+    if m:
+        return f"Giornata {m.group(1)}"
+    m = re.search(r"League Stage - (\d+)$", riga)
+    if m:
+        return f"Fase campionato, giornata {m.group(1)}"
+    for en, it in [("Round of 32", "Sedicesimi"), ("Round of 16", "Ottavi"),
+                   ("Quarter-final", "Quarti"), ("Semi-final", "Semifinale"),
+                   ("Final", "Finale"), ("Play-off", "Playoff")]:
+        if en.lower() in riga.lower():
+            return it
+    return ""
 
 
 def chiave(ev):
@@ -201,7 +222,7 @@ def genera_ics(partite):
         titolo = f"{icona} {p['partita']}"
         if p.get("risultato"):
             titolo += f" ({p['risultato']})"
-        note = [comp] if comp else []
+        note = [" - ".join(x for x in (comp, p.get("dettaglio", "")) if x)] if comp else []
         if not p["con_orario"]:
             note.append("Orario non ancora ufficiale")
         uid = hashlib.sha1(p["id"].encode()).hexdigest() + "@juve-calendario"
@@ -267,6 +288,7 @@ def main():
             "partita": partita(ev.get("summary", "")),
             "risultato": risultato(ev.get("summary", "")) if ev["start"] < ora else "",
             "competizione": competizione(ev),
+            "dettaglio": dettaglio(ev),
             "start": ev["start"].isoformat(),
             "con_orario": ev["con_orario"],
             "luogo": ev.get("location", ""),
