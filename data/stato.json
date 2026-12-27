@@ -1,0 +1,428 @@
+{
+ "partite": {
+  "match-1550090@matchcalendar.football": {
+   "id": "match-1550090@matchcalendar.football",
+   "partita": "Frosinone - Juventus",
+   "risultato": "0-1",
+   "competizione": "Serie A",
+   "start": "2026-08-23T16:30:00+00:00",
+   "con_orario": true,
+   "luogo": "Stadio Benito Stirpe, Frosinone"
+  },
+  "match-1550101@matchcalendar.football": {
+   "id": "match-1550101@matchcalendar.football",
+   "partita": "Juventus - Parma",
+   "risultato": "2-0",
+   "competizione": "Serie A",
+   "start": "2026-08-29T18:45:00+00:00",
+   "con_orario": true,
+   "luogo": "Allianz Stadium, Torino"
+  },
+  "match-1550114@matchcalendar.football": {
+   "id": "match-1550114@matchcalendar.football",
+   "partita": "Juventus - Milan",
+   "risultato": "1-1",
+   "competizione": "Serie A",
+   "start": "2026-09-06T18:45:00+00:00",
+   "con_orario": true,
+   "luogo": "Allianz Stadium, Torino"
+  },
+  "match-1550124@matchcalendar.football": {
+   "id": "match-1550124@matchcalendar.football",
+   "partita": "Sassuolo - Juventus",
+   "risultato": "3-2",
+   "competizione": "Serie A",
+   "start": "2026-09-13T18:45:00+00:00",
+   "con_orario": true,
+   "luogo": "MAPEI Stadium - Città del Tricolore, Reggio Emilia"
+  },
+  "match-1636278@matchcalendar.football": {
+   "id": "match-1636278@matchcalendar.football",
+   "partita": "Juventus - NEC Nijmegen",
+   "risultato": "5-0",
+   "competizione": "Europa League",
+   "start": "2026-09-17T19:00:00+00:00",
+   "con_orario": true,
+   "luogo": "Allianz Stadium, Torino"
+  },
+  "match-1550132@matchcalendar.football": {
+   "id": "match-1550132@matchcalendar.football",
+   "partita": "Juventus - Atalanta",
+   "risultato": "2-0",
+   "competizione": "Serie A",
+   "start": "2026-09-20T16:00:00+00:00",
+   "con_orario": true,
+   "luogo": "Allianz Stadium, Torino"
+  },
+  "match-1550138@matchcalendar.football": {
+   "id": "match-1550138@matchcalendar.football",
+   "partita": "Cagliari - Juventus",
+   "risultato": "1-1",
+   "competizione": "Serie A",
+   "start": "2026-10-11T18:45:00+00:00",
+   "con_orario": true,
+   "luogo": "Unipol Domus, Cagliari"
+  },
+  "match-1636243@matchcalendar.football": {
+   "id": "match-1636243@matchcalendar.football",
+   "partita": "Celta Vigo - Juventus",
+   "risultato": "1-2",
+   "competizione": "Europa League",
+   "start": "2026-10-15T19:00:00+00:00",
+   "con_orario": true,
+   "luogo": "Estadio Abanca-Balaídos, Vigo"
+  },
+  "match-1550152@matchcalendar.football": {
+   "id": "match-1550152@matchcalendar.football",
+   "partita": "Juventus - Lazio",
+   "risultato": "0-3",
+   "competizione": "Serie A",
+   "start": "2026-10-18T18:45:00+00:00",
+   "con_orario": true,
+   "luogo": "Allianz Stadium, Torino"
+  },
+  "match-1636276@matchcalendar.football": {
+   "id": "match-1636276@matchcalendar.football",
+   "partita": "Juventus - Rennes",
+   "risultato": "2-2",
+   "competizione": "Europa League",
+   "start": "2026-10-22T16:45:00+00:00",
+   "con_orario": true,
+   "luogo": "Allianz Stadium, Torino"
+  },
+  "match-1550163@matchcalendar.football": {
+   "id": "match-1550163@matchcalendar.football",
+   "partita": "Lecce - Juventus",
+   "risultato": "0-2",
+   "competizione": "Serie A",
+   "start": "2026-10-25T17:00:00+00:00",
+   "con_orario": true,
+   "luogo": "Stadio Comunale Via del Mare, Lecce"
+  },
+  "match-1550171@matchcalendar.football": {
+   "id": "match-1550171@matchcalendar.football",
+   "partita": "Genoa - Juventus",
+   "risultato": "2-0",
+   "competizione": "Serie A",
+   "start": "2026-10-28T19:45:00+00:00",
+   "con_orario": true,
+   "luogo": "Stadio Comunale Luigi Ferraris, Genova"
+  },
+  "match-1550182@matchcalendar.football": {
+   "id": "match-1550182@matchcalendar.football",
+   "partita": "Juventus - Napoli",
+   "risultato": "2-0",
+   "competizione": "Serie A",
+   "start": "2026-11-01T19:45:00+00:00",
+   "con_orario": true,
+   "luogo": "Allianz Stadium, Torino"
+  },
+  "match-1636219@matchcalendar.football": {
+   "id": "match-1636219@matchcalendar.football",
+   "partita": "AZ Alkmaar - Juventus",
+   "risultato": "1-2",
+   "competizione": "Europa League",
+   "start": "2026-11-05T20:00:00+00:00",
+   "con_orario": true,
+   "luogo": "AFAS Stadion, Alkmaar"
+  },
+  "match-1550189@matchcalendar.football": {
+   "id": "match-1550189@matchcalendar.football",
+   "partita": "Fiorentina - Juventus",
+   "risultato": "2-2",
+   "competizione": "Serie A",
+   "start": "2026-11-08T19:45:00+00:00",
+   "con_orario": true,
+   "luogo": "Stadio Artemio Franchi, Firenze"
+  },
+  "match-1550201@matchcalendar.football": {
+   "id": "match-1550201@matchcalendar.football",
+   "partita": "Juventus - Venezia",
+   "risultato": "4-0",
+   "competizione": "Serie A",
+   "start": "2026-11-22T11:30:00+00:00",
+   "con_orario": true,
+   "luogo": "Allianz Stadium, Torino"
+  },
+  "match-1636277@matchcalendar.football": {
+   "id": "match-1636277@matchcalendar.football",
+   "partita": "Juventus - Omonia Nicosia",
+   "risultato": "4-1",
+   "competizione": "Europa League",
+   "start": "2026-11-26T20:00:00+00:00",
+   "con_orario": true,
+   "luogo": "Allianz Stadium, Torino"
+  },
+  "match-1550209@matchcalendar.football": {
+   "id": "match-1550209@matchcalendar.football",
+   "partita": "Como - Juventus",
+   "risultato": "3-0",
+   "competizione": "Serie A",
+   "start": "2026-11-29T19:45:00+00:00",
+   "con_orario": true,
+   "luogo": "Stadio Giuseppe Sinigaglia, Como"
+  },
+  "match-1638134@matchcalendar.football": {
+   "id": "match-1638134@matchcalendar.football",
+   "partita": "Juventus - Sassuolo",
+   "risultato": "2-1",
+   "competizione": "Coppa Italia",
+   "start": "2026-12-03T20:00:00+00:00",
+   "con_orario": true,
+   "luogo": "Allianz Stadium, Torino"
+  },
+  "match-1550222@matchcalendar.football": {
+   "id": "match-1550222@matchcalendar.football",
+   "partita": "Juventus - Udinese",
+   "risultato": "4-0",
+   "competizione": "Serie A",
+   "start": "2026-12-06T17:00:00+00:00",
+   "con_orario": true,
+   "luogo": "Allianz Stadium, Torino"
+  },
+  "match-1636263@matchcalendar.football": {
+   "id": "match-1636263@matchcalendar.football",
+   "partita": "Hapoel Beer Sheva - Juventus",
+   "risultato": "1-5",
+   "competizione": "Europa League",
+   "start": "2026-12-10T17:45:00+00:00",
+   "con_orario": true,
+   "luogo": "Giulești, Bucharest"
+  },
+  "match-1550231@matchcalendar.football": {
+   "id": "match-1550231@matchcalendar.football",
+   "partita": "Juventus - Monza",
+   "risultato": "1-2",
+   "competizione": "Serie A",
+   "start": "2026-12-14T19:45:00+00:00",
+   "con_orario": true,
+   "luogo": "Allianz Stadium, Torino"
+  },
+  "match-1550238@matchcalendar.football": {
+   "id": "match-1550238@matchcalendar.football",
+   "partita": "Roma - Juventus",
+   "risultato": "0-3",
+   "competizione": "Serie A",
+   "start": "2026-12-19T19:45:00+00:00",
+   "con_orario": true,
+   "luogo": "Stadio Olimpico, Roma"
+  },
+  "match-1550248@matchcalendar.football": {
+   "id": "match-1550248@matchcalendar.football",
+   "partita": "Bologna - Juventus",
+   "risultato": "",
+   "competizione": "",
+   "start": "2027-01-03T19:45:00+00:00",
+   "con_orario": true,
+   "luogo": "Stadio Renato Dall'Ara, Bologna"
+  },
+  "match-1550261@matchcalendar.football": {
+   "id": "match-1550261@matchcalendar.football",
+   "partita": "Juventus - Torino",
+   "risultato": "",
+   "competizione": "",
+   "start": "2027-01-06T11:30:00+00:00",
+   "con_orario": true,
+   "luogo": "Allianz Stadium, Torino"
+  },
+  "match-1550272@matchcalendar.football": {
+   "id": "match-1550272@matchcalendar.football",
+   "partita": "Inter - Juventus",
+   "risultato": "",
+   "competizione": "",
+   "start": "2027-01-10T19:45:00+00:00",
+   "con_orario": true,
+   "luogo": "Stadio Giuseppe Meazza, Milano"
+  },
+  "match-1550280@matchcalendar.football": {
+   "id": "match-1550280@matchcalendar.football",
+   "partita": "Juventus - Genoa",
+   "risultato": "",
+   "competizione": "",
+   "start": "2027-01-17T19:45:00+00:00",
+   "con_orario": true,
+   "luogo": "Allianz Stadium, Torino"
+  },
+  "match-1636259@matchcalendar.football": {
+   "id": "match-1636259@matchcalendar.football",
+   "partita": "Ferencvárosi TC - Juventus",
+   "risultato": "",
+   "competizione": "",
+   "start": "2027-01-21T17:45:00+00:00",
+   "con_orario": true,
+   "luogo": "Groupama Aréna, Budapest"
+  },
+  "match-1550294@matchcalendar.football": {
+   "id": "match-1550294@matchcalendar.football",
+   "partita": "Juventus - Cagliari",
+   "risultato": "",
+   "competizione": "",
+   "start": "2027-01-24T19:45:00+00:00",
+   "con_orario": true,
+   "luogo": "Allianz Stadium, Torino"
+  },
+  "match-1636275@matchcalendar.football": {
+   "id": "match-1636275@matchcalendar.football",
+   "partita": "Juventus - Real Sociedad",
+   "risultato": "",
+   "competizione": "",
+   "start": "2027-01-28T20:00:00+00:00",
+   "con_orario": true,
+   "luogo": "Allianz Stadium, Torino"
+  },
+  "match-1550297@matchcalendar.football": {
+   "id": "match-1550297@matchcalendar.football",
+   "partita": "Milan - Juventus",
+   "risultato": "",
+   "competizione": "",
+   "start": "2027-01-31T17:30:00+00:00",
+   "con_orario": true,
+   "luogo": "Stadio Giuseppe Meazza, Milano"
+  },
+  "match-1550313@matchcalendar.football": {
+   "id": "match-1550313@matchcalendar.football",
+   "partita": "Juventus - Sassuolo",
+   "risultato": "",
+   "competizione": "",
+   "start": "2027-02-07T17:30:00+00:00",
+   "con_orario": true,
+   "luogo": "Allianz Stadium, Torino"
+  },
+  "match-1550324@matchcalendar.football": {
+   "id": "match-1550324@matchcalendar.football",
+   "partita": "Napoli - Juventus",
+   "risultato": "",
+   "competizione": "",
+   "start": "2027-02-14T17:30:00+00:00",
+   "con_orario": true,
+   "luogo": "Stadio Diego Armando Maradona, Napoli"
+  },
+  "match-1550331@matchcalendar.football": {
+   "id": "match-1550331@matchcalendar.football",
+   "partita": "Juventus - Bologna",
+   "risultato": "",
+   "competizione": "",
+   "start": "2027-02-21T17:30:00+00:00",
+   "con_orario": true,
+   "luogo": "Allianz Stadium, Torino"
+  },
+  "match-1550344@matchcalendar.football": {
+   "id": "match-1550344@matchcalendar.football",
+   "partita": "Monza - Juventus",
+   "risultato": "",
+   "competizione": "",
+   "start": "2027-02-28T17:30:00+00:00",
+   "con_orario": true,
+   "luogo": "U-Power Stadium, Monza"
+  },
+  "match-1550350@matchcalendar.football": {
+   "id": "match-1550350@matchcalendar.football",
+   "partita": "Juventus - Roma",
+   "risultato": "",
+   "competizione": "",
+   "start": "2027-03-07T17:30:00+00:00",
+   "con_orario": true,
+   "luogo": "Allianz Stadium, Torino"
+  },
+  "match-1550363@matchcalendar.football": {
+   "id": "match-1550363@matchcalendar.football",
+   "partita": "Lazio - Juventus",
+   "risultato": "",
+   "competizione": "",
+   "start": "2027-03-14T17:30:00+00:00",
+   "con_orario": true,
+   "luogo": "Stadio Olimpico, Roma"
+  },
+  "match-1550371@matchcalendar.football": {
+   "id": "match-1550371@matchcalendar.football",
+   "partita": "Juventus - Como",
+   "risultato": "",
+   "competizione": "",
+   "start": "2027-03-21T17:30:00+00:00",
+   "con_orario": true,
+   "luogo": "Allianz Stadium, Torino"
+  },
+  "match-1550385@matchcalendar.football": {
+   "id": "match-1550385@matchcalendar.football",
+   "partita": "Torino - Juventus",
+   "risultato": "",
+   "competizione": "",
+   "start": "2027-04-04T16:30:00+00:00",
+   "con_orario": true,
+   "luogo": "Stadio Olimpico Grande Torino, Torino"
+  },
+  "match-1550392@matchcalendar.football": {
+   "id": "match-1550392@matchcalendar.football",
+   "partita": "Juventus - Lecce",
+   "risultato": "",
+   "competizione": "",
+   "start": "2027-04-11T16:30:00+00:00",
+   "con_orario": true,
+   "luogo": "Allianz Stadium, Torino"
+  },
+  "match-1550406@matchcalendar.football": {
+   "id": "match-1550406@matchcalendar.football",
+   "partita": "Venezia - Juventus",
+   "risultato": "",
+   "competizione": "",
+   "start": "2027-04-18T16:30:00+00:00",
+   "con_orario": true,
+   "luogo": "Stadio Pierluigi Penzo, Venezia"
+  },
+  "match-1550411@matchcalendar.football": {
+   "id": "match-1550411@matchcalendar.football",
+   "partita": "Juventus - Fiorentina",
+   "risultato": "",
+   "competizione": "",
+   "start": "2027-04-25T16:30:00+00:00",
+   "con_orario": true,
+   "luogo": "Allianz Stadium, Torino"
+  },
+  "match-1550419@matchcalendar.football": {
+   "id": "match-1550419@matchcalendar.football",
+   "partita": "Atalanta - Juventus",
+   "risultato": "",
+   "competizione": "",
+   "start": "2027-05-02T16:30:00+00:00",
+   "con_orario": true,
+   "luogo": "Gewiss Stadium, Bergamo"
+  },
+  "match-1550435@matchcalendar.football": {
+   "id": "match-1550435@matchcalendar.football",
+   "partita": "Udinese - Juventus",
+   "risultato": "",
+   "competizione": "",
+   "start": "2027-05-09T16:30:00+00:00",
+   "con_orario": true,
+   "luogo": "Bluenergy Stadium, Udine"
+  },
+  "match-1550441@matchcalendar.football": {
+   "id": "match-1550441@matchcalendar.football",
+   "partita": "Juventus - Inter",
+   "risultato": "",
+   "competizione": "",
+   "start": "2027-05-16T16:30:00+00:00",
+   "con_orario": true,
+   "luogo": "Allianz Stadium, Torino"
+  },
+  "match-1550453@matchcalendar.football": {
+   "id": "match-1550453@matchcalendar.football",
+   "partita": "Parma - Juventus",
+   "risultato": "",
+   "competizione": "",
+   "start": "2027-05-23T16:30:00+00:00",
+   "con_orario": true,
+   "luogo": "Stadio Ennio Tardini, Parma"
+  },
+  "match-1550461@matchcalendar.football": {
+   "id": "match-1550461@matchcalendar.football",
+   "partita": "Juventus - Frosinone",
+   "risultato": "",
+   "competizione": "",
+   "start": "2027-05-30T16:30:00+00:00",
+   "con_orario": true,
+   "luogo": "Allianz Stadium, Torino"
+  }
+ },
+ "promemoria_inviati": []
+}
